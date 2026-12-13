@@ -5,7 +5,7 @@ Bot sederhana (EMA crossover) pakai **Exness Trading API** (REST).
 
 ## Setup
 ```bash
-cd exness-bot
+cd exness-trading-bot
 python -m venv .venv && source .venv/bin/activate   # opsional
 pip install -r requirements.txt
 cp .env.example .env
